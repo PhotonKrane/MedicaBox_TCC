@@ -16,12 +16,12 @@ O MedicaBox é um organizador de medicamentos automatizado integrado a um aplica
 4. O aplicativo notifica o usuário.
 
 ## 👥 Membros:
-- Beatriz Cerioni
-- Caio Sales
-- Gabriela Furucho
-- Isaac Correa
-- Pedro Lerio
-- Tiago Oliveira
+- **Beatriz Cerioni** — Eletrônica
+- **Caio Sales** — Mecânica
+- **Gabriela Furucho** — Eletrônica
+- **Isaac Correa** — Programação e Eletrônica
+- **Pedro Lerio** — Ajuda Geral
+- **Tiago Oliveira** — Mecânica
 
 ## 📱 Tecnologias:
 - Programação Mobile
